@@ -1,0 +1,66 @@
+{
+  "description": "Security sources for serious issues, zero-days, supply chain attacks and breaches that affect AI tools, developers or widely used software.",
+  "advisories_and_databases": [
+    {
+      "name": "CISA Known Exploited Vulnerabilities catalog",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "category": "government_advisory"
+    },
+    {
+      "name": "GitHub Advisory Database",
+      "url": "https://github.com/advisories",
+      "category": "advisory_database"
+    },
+    {
+      "name": "NVD recent CVEs",
+      "url": "https://nvd.nist.gov/",
+      "category": "vulnerability_database"
+    },
+    {
+      "name": "OpenSSF",
+      "url": "https://openssf.org/",
+      "category": "supply_chain"
+    }
+  ],
+  "news_sites": [
+    {
+      "name": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/",
+      "rss": "https://www.bleepingcomputer.com/feed/",
+      "category": "security_news"
+    },
+    {
+      "name": "The Hacker News",
+      "url": "https://thehackernews.com/",
+      "rss": "https://feeds.feedburner.com/TheHackersNews",
+      "category": "security_news"
+    },
+    {
+      "name": "SecurityWeek",
+      "url": "https://www.securityweek.com/",
+      "category": "security_news"
+    },
+    {
+      "name": "Krebs on Security",
+      "url": "https://krebsonsecurity.com/",
+      "category": "security_news"
+    },
+    {
+      "name": "Have I Been Pwned",
+      "url": "https://haveibeenpwned.com/",
+      "category": "breach_reports"
+    }
+  ],
+  "include_when": [
+    "A vulnerability is actively exploited, critical, or affects a tool many AI builders use (npm, PyPI, VS Code extensions, coding agents, MCP servers, AI SDKs).",
+    "A supply chain attack hits a popular package or extension.",
+    "A major breach exposes user data at an AI or tech company.",
+    "A new class of attack against AI agents or models is demonstrated with real impact, such as prompt injection leading to data theft."
+  ],
+  "exclude": [
+    "Routine patch notes with no real risk.",
+    "Speculative doom posts with no advisory or evidence.",
+    "Anything that needs exploit steps to explain. Say what is affected and what to update, never how to exploit it."
+  ],
+  "writing_rule": "For security items, tell the reader what is affected, how serious it is, and what to do (update, rotate keys, check versions). Never include exploit code, payloads or attack steps."
+}

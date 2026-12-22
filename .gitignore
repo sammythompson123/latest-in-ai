@@ -1,0 +1,19 @@
+# Your own settings and history stay local
+config/settings.json
+state/seen.json
+
+# Python
+__pycache__/
+*.pyc
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Secrets never belong in this repo
+.env
+.env.*
+*.pem
+*.key

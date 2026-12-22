@@ -1,0 +1,150 @@
+{
+  "description": "Public YouTube channels for the Latest in AI sweep. Always look up channels by channel_id, never by handle, because several obvious handles belong to unrelated channels.",
+  "treg": {
+    "endpoint_id": "treg.youtube.channel.videos:free",
+    "params_example": {
+      "channel_id": "UC2ojq-nuP8ceeHqiroeKhBA"
+    },
+    "note": "Needs the channel_id (starts with UC). Handles aren't accepted.",
+    "returns": "videos with title, url, video_id, published (relative text like '2 hours ago'), views, duration_text"
+  },
+  "fallback": "If Treg isn't connected, use web search for the channel name plus today's date, or open the channel's Videos tab.",
+  "channels": [
+    {
+      "name": "Nate Herk",
+      "handle": "@nateherk",
+      "channel_id": "UC2ojq-nuP8ceeHqiroeKhBA",
+      "channel_title": "Nate Herk | AI Automation",
+      "category": "automation_and_agents",
+      "verified": "channel page canonical id matched, checked 22 Dec 2026"
+    },
+    {
+      "name": "Greg Isenberg",
+      "handle": "@GregIsenberg",
+      "channel_id": "UCPjNBjflYl0-HQtUvOx0Ibw",
+      "channel_title": "Greg Isenberg",
+      "category": "startups_and_builders",
+      "verified": "channel page canonical id matched, checked 22 Dec 2026"
+    },
+    {
+      "name": "Riley Brown",
+      "handle": "@rileybrownai",
+      "channel_id": "UCMcoud_ZW7cfxeIugBflSBw",
+      "channel_title": "Riley Brown",
+      "category": "vibe_coding",
+      "verified": "channel page canonical id matched, checked 22 Dec 2026"
+    },
+    {
+      "name": "Alex Finn",
+      "handle": "@AlexFinnOfficial",
+      "channel_id": "UCfQNB91qRP_5ILeu_S_bSkg",
+      "channel_title": "Alex Finn",
+      "category": "vibe_coding",
+      "verified": "channel page canonical id matched, checked 22 Dec 2026"
+    },
+    {
+      "name": "Matthew Berman",
+      "handle": "@matthew_berman",
+      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channel_title": "Matthew Berman",
+      "category": "ai_news_and_models",
+      "verified": "channel page canonical id matched, checked 22 Dec 2026"
+    },
+    {
+      "name": "Andrej Karpathy",
+      "handle": "@AndrejKarpathy",
+      "channel_id": "UCXUPKJO5MZQN11PqgIvyuvQ",
+      "channel_title": "Andrej Karpathy",
+      "category": "research_and_education",
+      "verified": "channel page canonical id matched, checked 22 Dec 2026"
+    },
+    {
+      "name": "Fireship",
+      "handle": "@Fireship",
+      "channel_id": "UCsBjURrPoezykLs9EqgamOA",
+      "channel_title": "Fireship",
+      "category": "dev_news",
+      "verified": "channel page canonical id matched, checked 22 Dec 2026"
+    },
+    {
+      "name": "AI Explained",
+      "handle": "@aiexplained-official",
+      "channel_id": "UCNJ1Ymd5yFuUPtn21xtRbbw",
+      "channel_title": "AI Explained",
+      "category": "ai_news_and_analysis",
+      "verified": "channel page canonical id matched, checked 22 Dec 2026"
+    },
+    {
+      "name": "Wes Roth",
+      "handle": "@WesRoth",
+      "channel_id": "UCqcbQf6yw5KzRoDDcZ_wBSw",
+      "channel_title": "Wes Roth",
+      "category": "ai_news",
+      "verified": "channel page canonical id matched, checked 22 Dec 2026"
+    },
+    {
+      "name": "Matt Wolfe",
+      "handle": "@mreflow",
+      "channel_id": "UChpleBmo18P08aKCIgti38g",
+      "channel_title": "Matt Wolfe",
+      "category": "ai_tools",
+      "verified": "channel page canonical id matched, checked 22 Dec 2026"
+    },
+    {
+      "name": "Liam Ottley",
+      "handle": "@liamottley",
+      "channel_id": "UCui4jxDaMb53Gdh-AZUTPAg",
+      "channel_title": "Liam Ottley",
+      "category": "ai_business",
+      "verified": "channel page canonical id matched, checked 22 Dec 2026"
+    },
+    {
+      "name": "Nick Saraev",
+      "handle": "@nicksaraev",
+      "channel_id": "UCbo-KbSjJDG6JWQ_MTZ_rNA",
+      "channel_title": "Nick Saraev",
+      "category": "automation",
+      "verified": "channel page canonical id matched, checked 22 Dec 2026"
+    },
+    {
+      "name": "Cole Medin",
+      "handle": "@ColeMedin",
+      "channel_id": "UCMwVTLZIRRUyyVrkjDpn4pA",
+      "channel_title": "Cole Medin",
+      "category": "agents_and_coding",
+      "verified": "channel page canonical id matched, checked 22 Dec 2026"
+    },
+    {
+      "name": "OpenAI",
+      "handle": "@OpenAI",
+      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+      "channel_title": "OpenAI",
+      "category": "official_lab",
+      "verified": "channel page canonical id matched, checked 22 Dec 2026"
+    },
+    {
+      "name": "Anthropic",
+      "handle": "@anthropic-ai",
+      "channel_id": "UCrDwWp7EBBv4NwvScIpBDOA",
+      "channel_title": "Anthropic",
+      "category": "official_lab",
+      "verified": "channel page canonical id matched, checked 22 Dec 2026"
+    },
+    {
+      "name": "Google DeepMind",
+      "handle": "@googledeepmind",
+      "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
+      "channel_title": "Google DeepMind",
+      "category": "official_lab",
+      "verified": "channel page canonical id matched, checked 22 Dec 2026"
+    }
+  ],
+  "lookalike_warnings": [
+    "YouTube @MatthewBerman is a musician, not the AI creator. Use @matthew_berman (UCawZsQWqfGSbCI5yjkdVkTA).",
+    "YouTube @RileyBrown is an unrelated small channel. Use @rileybrownai (UCMcoud_ZW7cfxeIugBflSBw).",
+    "YouTube @AlexFinn is a car channel. Use @AlexFinnOfficial (UCfQNB91qRP_5ILeu_S_bSkg).",
+    "YouTube @AIExplained is an unrelated channel. Use @aiexplained-official (UCNJ1Ymd5yFuUPtn21xtRbbw).",
+    "YouTube @anthropic is an unrelated comedian. Use @anthropic-ai (UCrDwWp7EBBv4NwvScIpBDOA).",
+    "Matt Wolfe's YouTube handle is @mreflow (UChpleBmo18P08aKCIgti38g), not @MattWolfe."
+  ]
+}

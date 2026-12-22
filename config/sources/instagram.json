@@ -1,0 +1,83 @@
+{
+  "description": "Public Instagram accounts for the Latest in AI sweep. Instagram is mostly a backup source: AI brands and creators often post launches there as reels, sometimes before or alongside X.",
+  "treg": {
+    "endpoint_id": "treg.instagram.user.posts:free",
+    "params_example": {
+      "username": "openai"
+    },
+    "returns": "posts with caption, url, code, kind, owner, taken_at (ISO UTC), likes, comments"
+  },
+  "fallback": "If Treg isn't connected, use web search (for example 'instagram openai new') or skip Instagram and rely on X and official blogs.",
+  "accounts": [
+    {
+      "username": "openai",
+      "name": "OpenAI",
+      "category": "official_lab",
+      "priority": "core"
+    },
+    {
+      "username": "claudeai",
+      "name": "Claude",
+      "category": "official_lab",
+      "priority": "core"
+    },
+    {
+      "username": "higgsfield.ai",
+      "name": "Higgsfield",
+      "category": "video_ai",
+      "priority": "core"
+    },
+    {
+      "username": "klingai_official",
+      "name": "Kling AI",
+      "category": "video_ai",
+      "priority": "core"
+    },
+    {
+      "username": "dreamina_ai",
+      "name": "Dreamina",
+      "category": "video_ai",
+      "priority": "core"
+    },
+    {
+      "username": "magnific_ai",
+      "name": "Magnific",
+      "category": "image_ai",
+      "priority": "core"
+    },
+    {
+      "username": "nateherkai",
+      "name": "Nate Herk",
+      "category": "creator",
+      "priority": "core"
+    },
+    {
+      "username": "gregisenberg",
+      "name": "Greg Isenberg",
+      "category": "creator",
+      "priority": "core"
+    },
+    {
+      "username": "realrileybrown",
+      "name": "Riley Brown",
+      "category": "creator",
+      "priority": "core"
+    },
+    {
+      "username": "evolving.ai",
+      "name": "Evolving AI",
+      "category": "ai_news",
+      "priority": "optional"
+    },
+    {
+      "username": "uncover.ai",
+      "name": "Uncover AI",
+      "category": "ai_news",
+      "priority": "optional"
+    }
+  ],
+  "notes": [
+    "Instagram captions are often short hype. Use them to spot a launch, then confirm it on the official site or blog before including it.",
+    "If an account can't be found, skip it. Don't guess a different handle."
+  ]
+}

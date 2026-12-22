@@ -1,0 +1,173 @@
+{
+  "description": "Official blogs, changelogs, release notes and GitHub releases. These are the best sources to confirm a launch and to get the 'try it' link.",
+  "blogs_and_news": [
+    {
+      "name": "OpenAI News",
+      "url": "https://openai.com/news/",
+      "category": "labs"
+    },
+    {
+      "name": "Anthropic News",
+      "url": "https://www.anthropic.com/news",
+      "category": "labs"
+    },
+    {
+      "name": "Google AI Blog",
+      "url": "https://blog.google/technology/ai/",
+      "rss": "https://blog.google/technology/ai/rss/",
+      "category": "labs"
+    },
+    {
+      "name": "Google DeepMind Blog",
+      "url": "https://deepmind.google/discover/blog/",
+      "category": "labs"
+    },
+    {
+      "name": "xAI News",
+      "url": "https://x.ai/news",
+      "category": "labs"
+    },
+    {
+      "name": "Meta AI Blog",
+      "url": "https://ai.meta.com/blog/",
+      "category": "labs"
+    },
+    {
+      "name": "Mistral AI News",
+      "url": "https://mistral.ai/news",
+      "category": "labs"
+    },
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog",
+      "rss": "https://huggingface.co/blog/feed.xml",
+      "category": "open_models"
+    },
+    {
+      "name": "NVIDIA Blog AI",
+      "url": "https://blogs.nvidia.com/blog/category/generative-ai/",
+      "category": "hardware_and_models"
+    },
+    {
+      "name": "Microsoft AI Blog",
+      "url": "https://blogs.microsoft.com/ai/",
+      "category": "labs"
+    },
+    {
+      "name": "Qwen Blog",
+      "url": "https://qwenlm.github.io/blog/",
+      "category": "open_models"
+    },
+    {
+      "name": "GitHub Blog Changelog",
+      "url": "https://github.blog/changelog/",
+      "rss": "https://github.blog/changelog/feed/",
+      "category": "dev_tools"
+    },
+    {
+      "name": "Cloudflare Blog",
+      "url": "https://blog.cloudflare.com/",
+      "rss": "https://blog.cloudflare.com/rss/",
+      "category": "dev_tools"
+    },
+    {
+      "name": "Vercel Blog",
+      "url": "https://vercel.com/blog",
+      "category": "dev_tools"
+    },
+    {
+      "name": "Simon Willison's Weblog",
+      "url": "https://simonwillison.net/",
+      "rss": "https://simonwillison.net/atom/everything/",
+      "category": "analysis"
+    }
+  ],
+  "changelogs_and_release_notes": [
+    {
+      "name": "Anthropic API release notes",
+      "url": "https://docs.anthropic.com/en/release-notes/overview",
+      "category": "labs"
+    },
+    {
+      "name": "Claude Code changelog",
+      "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+      "category": "coding"
+    },
+    {
+      "name": "OpenAI platform changelog",
+      "url": "https://platform.openai.com/docs/changelog",
+      "category": "labs"
+    },
+    {
+      "name": "OpenAI Codex releases",
+      "url": "https://github.com/openai/codex/releases",
+      "category": "coding"
+    },
+    {
+      "name": "Gemini API release notes",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog",
+      "category": "labs"
+    },
+    {
+      "name": "Cursor changelog",
+      "url": "https://cursor.com/changelog",
+      "category": "coding"
+    },
+    {
+      "name": "n8n release notes",
+      "url": "https://docs.n8n.io/release-notes/",
+      "category": "automation"
+    },
+    {
+      "name": "ElevenLabs changelog",
+      "url": "https://elevenlabs.io/docs/changelog",
+      "category": "creative"
+    },
+    {
+      "name": "Runway changelog",
+      "url": "https://help.runwayml.com/hc/en-us/sections/changelog",
+      "category": "creative"
+    }
+  ],
+  "github_releases": [
+    {
+      "repo": "anthropics/claude-code",
+      "url": "https://github.com/anthropics/claude-code/releases",
+      "category": "coding"
+    },
+    {
+      "repo": "openai/codex",
+      "url": "https://github.com/openai/codex/releases",
+      "category": "coding"
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "url": "https://github.com/google-gemini/gemini-cli/releases",
+      "category": "coding"
+    },
+    {
+      "repo": "ollama/ollama",
+      "url": "https://github.com/ollama/ollama/releases",
+      "category": "open_models"
+    },
+    {
+      "repo": "huggingface/transformers",
+      "url": "https://github.com/huggingface/transformers/releases",
+      "category": "open_models"
+    },
+    {
+      "repo": "n8n-io/n8n",
+      "url": "https://github.com/n8n-io/n8n/releases",
+      "category": "automation"
+    },
+    {
+      "repo": "modelcontextprotocol/servers",
+      "url": "https://github.com/modelcontextprotocol/servers/releases",
+      "category": "agents"
+    }
+  ],
+  "notes": [
+    "URLs change over time. If one 404s, search for the product name plus 'changelog' or 'release notes' and use the official page.",
+    "Prefer the official page as the source link for a launch, even if you first saw it on X or Reddit."
+  ]
+}

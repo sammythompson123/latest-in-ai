@@ -1,0 +1,407 @@
+{
+  "description": "Public X accounts and public search queries for the Latest in AI sweep. All accounts are public, well-known AI labs, products, news outlets, security outlets and creators. Handles were checked on 22 Dec 2026; handles change, so if one doesn't resolve, search for the official account by name.",
+  "notes": [
+    "Search public posts only. Use from: handles or keyword queries.",
+    "Keep queries short enough for X search. Split a group into two queries if X rejects it as too long.",
+    "Leaks and teaser accounts (for example testingcatalog, kimmonismus, btibor91) often post early but unverified news. Treat their posts as rumours until an official source confirms."
+  ],
+  "account_groups": {
+    "labs_and_models": {
+      "why": "New model releases and lab announcements, straight from the source.",
+      "accounts": [
+        {
+          "handle": "OpenAI",
+          "name": "OpenAI"
+        },
+        {
+          "handle": "OpenAIDevs",
+          "name": "OpenAI Developers"
+        },
+        {
+          "handle": "sama",
+          "name": "Sam Altman"
+        },
+        {
+          "handle": "AnthropicAI",
+          "name": "Anthropic"
+        },
+        {
+          "handle": "claudeai",
+          "name": "Claude"
+        },
+        {
+          "handle": "ClaudeDevs",
+          "name": "Claude Developers"
+        },
+        {
+          "handle": "GoogleDeepMind",
+          "name": "Google DeepMind"
+        },
+        {
+          "handle": "GoogleAI",
+          "name": "Google AI"
+        },
+        {
+          "handle": "GeminiApp",
+          "name": "Google Gemini"
+        },
+        {
+          "handle": "demishassabis",
+          "name": "Demis Hassabis"
+        },
+        {
+          "handle": "grok",
+          "name": "Grok"
+        },
+        {
+          "handle": "build",
+          "name": "Grok Build"
+        },
+        {
+          "handle": "AIatMeta",
+          "name": "AI at Meta"
+        },
+        {
+          "handle": "MistralAI",
+          "name": "Mistral AI"
+        },
+        {
+          "handle": "deepseek_ai",
+          "name": "DeepSeek"
+        },
+        {
+          "handle": "Alibaba_Qwen",
+          "name": "Qwen"
+        },
+        {
+          "handle": "Kimi_Moonshot",
+          "name": "Kimi (Moonshot AI)"
+        },
+        {
+          "handle": "Zai_org",
+          "name": "Z.ai"
+        },
+        {
+          "handle": "MiniMax__AI",
+          "name": "MiniMax"
+        },
+        {
+          "handle": "huggingface",
+          "name": "Hugging Face"
+        },
+        {
+          "handle": "NVIDIAAI",
+          "name": "NVIDIA AI"
+        },
+        {
+          "handle": "perplexity_ai",
+          "name": "Perplexity"
+        },
+        {
+          "handle": "MicrosoftAI",
+          "name": "Microsoft AI"
+        },
+        {
+          "handle": "cohere",
+          "name": "Cohere"
+        }
+      ]
+    },
+    "coding_and_dev_tools": {
+      "why": "Coding agents, app builders and developer platforms.",
+      "accounts": [
+        {
+          "handle": "github",
+          "name": "GitHub"
+        },
+        {
+          "handle": "GitHubCopilot",
+          "name": "GitHub Copilot"
+        },
+        {
+          "handle": "cognition",
+          "name": "Cognition (Devin)"
+        },
+        {
+          "handle": "Replit",
+          "name": "Replit"
+        },
+        {
+          "handle": "Lovable",
+          "name": "Lovable"
+        },
+        {
+          "handle": "boltdotnew",
+          "name": "bolt.new"
+        },
+        {
+          "handle": "v0",
+          "name": "v0 by Vercel"
+        },
+        {
+          "handle": "vercel",
+          "name": "Vercel"
+        },
+        {
+          "handle": "Cloudflare",
+          "name": "Cloudflare"
+        },
+        {
+          "handle": "openclaw",
+          "name": "OpenClaw"
+        }
+      ]
+    },
+    "video_image_creative_ai": {
+      "why": "Video, image, voice and music generation tools.",
+      "accounts": [
+        {
+          "handle": "higgsfield_ai",
+          "name": "Higgsfield"
+        },
+        {
+          "handle": "Kling_ai",
+          "name": "Kling AI"
+        },
+        {
+          "handle": "runwayml",
+          "name": "Runway"
+        },
+        {
+          "handle": "LumaLabsAI",
+          "name": "Luma AI"
+        },
+        {
+          "handle": "pika_labs",
+          "name": "Pika"
+        },
+        {
+          "handle": "Hailuo_AI",
+          "name": "Hailuo (MiniMax video)"
+        },
+        {
+          "handle": "midjourney",
+          "name": "Midjourney"
+        },
+        {
+          "handle": "ideogram_ai",
+          "name": "Ideogram"
+        },
+        {
+          "handle": "bfl_ai",
+          "name": "Black Forest Labs (FLUX)"
+        },
+        {
+          "handle": "StabilityAI",
+          "name": "Stability AI"
+        },
+        {
+          "handle": "fal",
+          "name": "fal"
+        },
+        {
+          "handle": "ElevenLabs",
+          "name": "ElevenLabs"
+        },
+        {
+          "handle": "suno",
+          "name": "Suno"
+        },
+        {
+          "handle": "HeyGen",
+          "name": "HeyGen"
+        },
+        {
+          "handle": "dreamina_ai",
+          "name": "Dreamina"
+        },
+        {
+          "handle": "krea_ai",
+          "name": "Krea"
+        }
+      ]
+    },
+    "researchers_builders_creators": {
+      "why": "Well-known public AI researchers, builders and creators who break down new releases.",
+      "accounts": [
+        {
+          "handle": "karpathy",
+          "name": "Andrej Karpathy"
+        },
+        {
+          "handle": "simonw",
+          "name": "Simon Willison"
+        },
+        {
+          "handle": "emollick",
+          "name": "Ethan Mollick"
+        },
+        {
+          "handle": "swyx",
+          "name": "swyx"
+        },
+        {
+          "handle": "levelsio",
+          "name": "Pieter Levels"
+        },
+        {
+          "handle": "amasad",
+          "name": "Amjad Masad (Replit)"
+        },
+        {
+          "handle": "nateherk",
+          "name": "Nate Herk"
+        },
+        {
+          "handle": "mreflow",
+          "name": "Matt Wolfe"
+        },
+        {
+          "handle": "WesRoth",
+          "name": "Wes Roth"
+        },
+        {
+          "handle": "AIExplainedYT",
+          "name": "AI Explained"
+        },
+        {
+          "handle": "fireship_dev",
+          "name": "Fireship"
+        },
+        {
+          "handle": "rileybrown",
+          "name": "Riley Brown"
+        }
+      ]
+    },
+    "ai_news_outlets": {
+      "why": "AI and tech news accounts. Useful for catching launches, but confirm big claims with the official source.",
+      "accounts": [
+        {
+          "handle": "testingcatalog",
+          "name": "TestingCatalog (early leaks, treat as rumours)"
+        },
+        {
+          "handle": "kimmonismus",
+          "name": "Chubby (AI news and leaks)"
+        },
+        {
+          "handle": "btibor91",
+          "name": "Tibor Blaho (AI release tracking)"
+        },
+        {
+          "handle": "rowancheung",
+          "name": "Rowan Cheung"
+        },
+        {
+          "handle": "TechCrunch",
+          "name": "TechCrunch"
+        },
+        {
+          "handle": "verge",
+          "name": "The Verge"
+        },
+        {
+          "handle": "Techmeme",
+          "name": "Techmeme"
+        },
+        {
+          "handle": "arstechnica",
+          "name": "Ars Technica"
+        }
+      ]
+    },
+    "security": {
+      "why": "Security news, zero-days, breaches and advisories.",
+      "accounts": [
+        {
+          "handle": "BleepinComputer",
+          "name": "BleepingComputer"
+        },
+        {
+          "handle": "TheHackersNews",
+          "name": "The Hacker News"
+        },
+        {
+          "handle": "CISACyber",
+          "name": "CISA"
+        },
+        {
+          "handle": "vxunderground",
+          "name": "vx-underground"
+        },
+        {
+          "handle": "troyhunt",
+          "name": "Troy Hunt (Have I Been Pwned)"
+        },
+        {
+          "handle": "briankrebs",
+          "name": "Brian Krebs"
+        },
+        {
+          "handle": "watchtowrcyber",
+          "name": "watchTowr"
+        },
+        {
+          "handle": "SecurityWeek",
+          "name": "SecurityWeek"
+        }
+      ]
+    }
+  },
+  "handle_lookalikes": [
+    "@Cursor is an unrelated company. Look for the Cursor AI coding tool's official account instead.",
+    "@Qwen_AI is a crypto coin, not Qwen. Use @Alibaba_Qwen.",
+    "@BleepingComputer does not exist. Use @BleepinComputer.",
+    "@KrebsOnSecurity does not exist. Use @briankrebs.",
+    "Meta's AI account moved from @MetaAI to @AIatMeta.",
+    "Cognition moved from @cognition_labs to @cognition."
+  ],
+  "queries": {
+    "daily": [
+      {
+        "id": "releases",
+        "query": "(\"introducing\" OR \"now available\" OR \"we're releasing\" OR \"new model\" OR \"rolling out\") (AI OR model OR agent) -is:reply -is:retweet lang:en",
+        "why": "General launch language."
+      },
+      {
+        "id": "labs",
+        "query": "(OpenAI OR Anthropic OR \"Google DeepMind\" OR Gemini OR xAI OR Mistral OR DeepSeek OR Qwen) (launch OR release OR announcing OR \"now available\") -is:reply -is:retweet",
+        "why": "Lab launches."
+      },
+      {
+        "id": "coding",
+        "query": "(\"Claude Code\" OR Codex OR Cursor OR \"Grok Build\" OR \"vibe coding\" OR \"coding agent\") (launch OR release OR new OR update) -is:reply -is:retweet",
+        "why": "Coding agents and dev tools."
+      },
+      {
+        "id": "creative",
+        "query": "(Higgsfield OR Kling OR Runway OR Midjourney OR \"Luma AI\" OR ElevenLabs OR \"video model\" OR \"image model\") (launch OR release OR new OR update) -is:reply -is:retweet",
+        "why": "Video, image and creative AI."
+      },
+      {
+        "id": "security",
+        "query": "(CVE OR vulnerability OR \"zero-day\" OR breach OR \"security advisory\" OR \"supply chain\") (AI OR LLM OR npm OR node OR \"VS Code\" OR agent) -is:reply -is:retweet",
+        "why": "Security issues that affect AI or dev tools."
+      },
+      {
+        "id": "open_models",
+        "query": "(\"open weights\" OR \"open source model\" OR Hugging Face) (release OR released OR launch) -is:reply -is:retweet",
+        "why": "Open model releases."
+      }
+    ],
+    "breaking": [
+      {
+        "id": "core_accounts",
+        "query": "(from:OpenAI OR from:AnthropicAI OR from:claudeai OR from:GoogleDeepMind OR from:GoogleAI OR from:grok OR from:AIatMeta OR from:MistralAI OR from:deepseek_ai OR from:Alibaba_Qwen OR from:Kimi_Moonshot OR from:huggingface OR from:OpenAIDevs OR from:ClaudeDevs OR from:karpathy OR from:higgsfield_ai OR from:Kling_ai OR from:runwayml OR from:BleepinComputer OR from:TheHackersNews OR from:CISACyber) -is:reply",
+        "why": "Fast check of the core official and security accounts for the breaking alert.",
+        "approx_length": 430
+      },
+      {
+        "id": "urgent_security",
+        "query": "(\"actively exploited\" OR \"zero-day\" OR \"emergency patch\" OR \"critical vulnerability\") (AI OR npm OR node OR python OR agent OR extension) -is:reply -is:retweet",
+        "why": "Urgent security news."
+      }
+    ]
+  }
+}

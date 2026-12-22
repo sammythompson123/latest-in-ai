@@ -1,0 +1,87 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Latest in AI seen log",
+  "description": "Keeps track of stories already reported so they aren't repeated. The bot creates and updates state/seen.json in this shape.",
+  "type": "object",
+  "properties": {
+    "version": {
+      "type": "integer"
+    },
+    "last_daily_run": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "ISO 8601 time with offset of the last daily digest."
+    },
+    "last_breaking_check": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "last_weekly_run": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "key": {
+            "type": "string",
+            "description": "Short stable id, for example 'openai-example-model-launch'."
+          },
+          "title": {
+            "type": "string"
+          },
+          "urls": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "first_seen": {
+            "type": "string"
+          },
+          "last_reported": {
+            "type": "string"
+          },
+          "reported_in": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "daily",
+                "breaking",
+                "weekly"
+              ]
+            }
+          },
+          "status": {
+            "enum": [
+              "confirmed",
+              "rumour",
+              "developing"
+            ]
+          }
+        },
+        "required": [
+          "key",
+          "title",
+          "urls",
+          "first_seen",
+          "last_reported",
+          "reported_in",
+          "status"
+        ]
+      }
+    }
+  },
+  "required": [
+    "version",
+    "items"
+  ]
+}

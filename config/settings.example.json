@@ -1,0 +1,41 @@
+{
+  "_comment": "Copy this file to config/settings.json and change what you like. All fields are optional; the skills use these defaults if a field is missing.",
+  "timezone": "Australia/Sydney",
+  "daily_time": "08:00",
+  "weekly_day": "Sunday",
+  "weekly_time": "17:00",
+  "breaking_check_every_hours": 3,
+  "breaking_quiet_hours": {
+    "start": "22:00",
+    "end": "07:00"
+  },
+  "window_hours": 24,
+  "catch_up_window_hours": 48,
+  "max_items_daily": 8,
+  "min_items_daily": 0,
+  "max_items_weekly": 12,
+  "interests": {
+    "models_and_labs": "high",
+    "coding_agents_and_dev_tools": "high",
+    "video_image_creative_ai": "high",
+    "security_and_hacks": "high",
+    "research_papers": "medium",
+    "ai_business_and_funding": "low"
+  },
+  "extra_topics": [],
+  "muted_topics": [],
+  "muted_sources": [],
+  "use_optional_sources": false,
+  "treg": {
+    "enabled_if_connected": true,
+    "free_endpoints_only": true,
+    "max_free_calls_per_sweep": 40
+  },
+  "output": {
+    "style": "chat",
+    "include_try_links": true,
+    "include_rumour_section": true,
+    "quiet_if_nothing_new": true
+  },
+  "delivery": "reply_in_chat_only"
+}

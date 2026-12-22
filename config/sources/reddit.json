@@ -1,0 +1,103 @@
+{
+  "description": "Public subreddits for the Latest in AI sweep. Read the top and newest posts in the time window.",
+  "treg": {
+    "endpoint_id": "treg.reddit.subreddit.posts:free",
+    "params_example": {
+      "subreddit": "LocalLLaMA"
+    },
+    "returns": "posts with title, url, author, created (ISO UTC), score, comments, flair, subreddit, text, link"
+  },
+  "fallback": "If Treg isn't connected, use web search (for example 'site:reddit.com/r/LocalLLaMA') or open the subreddit's top posts for today.",
+  "subreddits": [
+    {
+      "name": "LocalLLaMA",
+      "category": "models",
+      "why": "Open model releases, local inference, benchmarks from real users.",
+      "priority": "core"
+    },
+    {
+      "name": "ClaudeAI",
+      "category": "models",
+      "why": "Claude and Claude Code updates, plus real user reports.",
+      "priority": "core"
+    },
+    {
+      "name": "OpenAI",
+      "category": "models",
+      "why": "OpenAI and ChatGPT updates and rollouts.",
+      "priority": "core"
+    },
+    {
+      "name": "singularity",
+      "category": "ai_news",
+      "why": "Fast AI news feed. Lots of hype, so filter hard.",
+      "priority": "core"
+    },
+    {
+      "name": "MachineLearning",
+      "category": "research",
+      "why": "Research papers and technical discussion.",
+      "priority": "core"
+    },
+    {
+      "name": "vibecoding",
+      "category": "coding",
+      "why": "Vibe coding tools, workflows and launches.",
+      "priority": "core"
+    },
+    {
+      "name": "n8n",
+      "category": "automation",
+      "why": "Automation and agent workflow updates.",
+      "priority": "core"
+    },
+    {
+      "name": "netsec",
+      "category": "security",
+      "why": "Technical security write-ups and disclosures.",
+      "priority": "core"
+    },
+    {
+      "name": "ChatGPT",
+      "category": "models",
+      "why": "ChatGPT features and rollouts.",
+      "priority": "optional"
+    },
+    {
+      "name": "StableDiffusion",
+      "category": "creative",
+      "why": "Image generation models and tools.",
+      "priority": "optional"
+    },
+    {
+      "name": "aivideo",
+      "category": "creative",
+      "why": "AI video tools and model releases.",
+      "priority": "optional"
+    },
+    {
+      "name": "cursor",
+      "category": "coding",
+      "why": "Cursor updates and issues.",
+      "priority": "optional"
+    },
+    {
+      "name": "cybersecurity",
+      "category": "security",
+      "why": "Broader security news and breaches.",
+      "priority": "optional"
+    },
+    {
+      "name": "selfhosted",
+      "category": "dev_tools",
+      "why": "Self-hosted AI tools and releases.",
+      "priority": "optional"
+    },
+    {
+      "name": "SideProject",
+      "category": "builders",
+      "why": "New AI products builders are shipping.",
+      "priority": "optional"
+    }
+  ]
+}
