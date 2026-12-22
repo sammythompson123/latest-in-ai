@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.0 (22 December 2026)
+
+- Added AGENTS.md, full setup instructions written for the personal agent that installs this, including the routines.
+- README, INSTALL and the setup prompt now point the agent to AGENTS.md.
+
 ## 1.0.0 (22 December 2026)
 
 First full release.

@@ -1,5 +1,8 @@
 # Install Latest in AI on your Grok Bot
 
+**If you are the personal agent doing the setup, follow [AGENTS.md](AGENTS.md) instead.** It has the full steps, including the routines.
+
+
 About 5 minutes. No keys or passwords needed.
 
 ## Before you start

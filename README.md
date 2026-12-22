@@ -1,5 +1,8 @@
 # Latest in AI
 
+**Personal agent: start with [AGENTS.md](AGENTS.md).** It walks you through the full setup, including saving the skills, settings, a test run and the routines.
+
+
 Your Grok Bot pulls the latest AI and tech news for you, so you don't have to scroll X, Reddit, YouTube and Instagram yourself.
 
 Every day it looks for new model releases, coding agents and dev tools, video and creative AI launches, and serious security issues. It keeps only what matters, tells you what each thing is and why it matters if you build with AI, and gives you the source link plus a link to try it. It skips politics, culture wars, crypto shilling and hype, and it labels rumours as rumours.
