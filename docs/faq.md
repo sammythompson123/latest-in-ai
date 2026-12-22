@@ -24,6 +24,15 @@ Either it was a quiet day, or a source failed. Ask: "Which sources did you check
 **What timezone does it use?**
 Yours. Set `timezone` in `config/settings.json`, and tell your bot your timezone when you set up the routine.
 
+**I'm new to AI. Will I understand the digest?**
+Yes, that's who it's for. Each item says what it is and why it matters in plain words, and the first time an AI term comes up you get a one-line "New word" note. Reply "explain that" to any item for more, and see [glossary.md](glossary.md) for common AI words.
+
+**Do I get breaking alerts and a weekly roundup?**
+Only if you want them. The daily morning digest is the default. During setup your bot asks once whether you also want breaking alerts or the weekly roundup.
+
+**Who built this?**
+Latest in AI was built by Sam Thompson from Attua (https://attua.ai).
+
 **How do I stop the daily digest?**
 Ask your bot: "Pause the Latest in AI morning routine." Or "Delete it" to remove it.
 

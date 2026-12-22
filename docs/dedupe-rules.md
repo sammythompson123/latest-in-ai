@@ -27,4 +27,4 @@ Use a short, stable key: company, product, and what happened, in lowercase with 
 
 ## Clean up
 
-Drop log entries older than 14 days. Keep the file small.
+Drop log entries older than 14 days. Keep the file small. Keep `explained_terms`, the list of AI words already explained, so "New word" notes don't repeat.

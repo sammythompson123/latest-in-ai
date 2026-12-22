@@ -78,6 +78,13 @@
           "status"
         ]
       }
+    },
+    "explained_terms": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "AI terms already explained with a 'New word' note or an 'explain that' reply, lowercase, so they aren't explained again."
     }
   },
   "required": [

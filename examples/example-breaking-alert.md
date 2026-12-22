@@ -5,8 +5,8 @@
 ```
 Breaking in AI
 [Example] Lab A launches its new flagship model
-What happened: [Example placeholder] Lab A just released a new model and it's available now.
-Why it matters: [Example placeholder] Big step up for coding and agents, worth testing today.
+What happened: [Example placeholder] Lab A just released a new AI model and it's available now.
+Why it matters: [Example placeholder] It's a big step up from the last version, so you'll probably start seeing it in AI apps you already use.
 Source: https://example.com/lab-a/news/example-model
 Try it: https://example.com/lab-a/try
 ```

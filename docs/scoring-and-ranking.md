@@ -7,7 +7,7 @@ The goal is a short digest of things that actually matter, not a feed of everyth
 | Factor | Range | What it means |
 | --- | --- | --- |
 | Importance | 0 to 3 | How big is it? 3 = a flagship model, a major new capability, or a critical security issue. 2 = a notable release or feature. 1 = a small but real update. 0 = noise. |
-| Usefulness to builders | 0 to 3 | Does it change what someone building with AI can do, use, pay for or needs to secure? 3 = you could use it today. 0 = interesting but no practical effect. |
+| Usefulness | 0 to 3 | Does it change what someone using or building with AI can do, use, learn, pay for or needs to secure? 3 = you could use it today. 0 = interesting but no practical effect. |
 | Source trust | 0 to 2 | 2 = official source (lab blog, changelog, advisory). 1 = reputable news outlet or a well-known creator with evidence. 0 = leak account, anonymous post, or secondhand claim. |
 | Freshness | 0 to 2 | 2 = within the window and not reported before. 1 = within the window but partly known, or a real update to an earlier story. 0 = old news resurfacing. |
 | Hype or noise (subtract) | 0 to 2 | 1 = heavy hype, vague claims or engagement bait. 2 = mostly hype with little substance. |
@@ -20,6 +20,7 @@ The goal is a short digest of things that actually matter, not a feed of everyth
 - **4**: include only if the digest would otherwise be thin, or it matches one of your `extra_topics`.
 - **3 or less**: leave out.
 - **Serious security issues** scoring 5 or more always get a slot, even if it bumps a weaker item.
+- If `min_items_daily` is set above 0 and fewer items score 5 or more, add items scoring 4, best first, until you reach it. Never add items scoring 3 or less just to fill it.
 - Keep at most `max_items_daily` items (default 8).
 
 ## Interest weighting

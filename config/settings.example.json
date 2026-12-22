@@ -1,10 +1,18 @@
 {
-  "_comment": "Copy this file to config/settings.json and change what you like. All fields are optional; the skills use these defaults if a field is missing.",
+  "_comment": "Copy this file to config/settings.json and change what you like. All fields are optional; the skills use these defaults if a field is missing. repo_path is filled in by your bot during setup.",
+  "repo_path": "",
   "timezone": "Australia/Sydney",
   "daily_time": "08:00",
   "weekly_day": "Sunday",
   "weekly_time": "17:00",
   "breaking_check_every_hours": 3,
+  "breaking_check_times": [
+    "07:00",
+    "10:00",
+    "13:00",
+    "16:00",
+    "19:00"
+  ],
   "breaking_quiet_hours": {
     "start": "22:00",
     "end": "07:00"
@@ -35,7 +43,8 @@
     "style": "chat",
     "include_try_links": true,
     "include_rumour_section": true,
-    "quiet_if_nothing_new": true
+    "quiet_if_nothing_new": true,
+    "explain_new_terms": true
   },
   "delivery": "reply_in_chat_only"
 }
